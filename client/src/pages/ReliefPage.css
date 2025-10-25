@@ -1,0 +1,79 @@
+.relief-page-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.relief-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.relief-header h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.relief-header p {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.relief-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.relief-card {
+    background-color: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--card-shadow);
+    padding: 2rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.relief-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.relief-card h3 {
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.4rem;
+}
+
+.relief-card p {
+    color: #777;
+    flex-grow: 1; /* Pushes the button to the bottom */
+    margin-bottom: 1.5rem;
+}
+
+.card-icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--white);
+}
+
+/* Unique colors for each icon */
+.card-icon.breathing {
+    background-color: #64B5F6; /* Blue */
+}
+.card-icon.meditation {
+    background-color: #81C784; /* Green */
+}
+.card-icon.music {
+    background-color: #FFB74D; /* Orange */
+}
+.card-icon.timer {
+    background-color: #E57373; /* Red */
+}

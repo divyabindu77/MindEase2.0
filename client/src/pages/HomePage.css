@@ -1,0 +1,224 @@
+/* 🌿 Polished HomePage Styles for MindEase */
+
+/* Container */
+.homepage-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+    padding: 2.5rem;
+    animation: fadeIn 0.6s ease-in-out;
+    background: #f9f9fb; /* Soft neutral background */
+    min-height: 100vh;
+}
+
+/* Mood Input Card */
+.mood-input-card {
+    background-color: #ffffff;
+    padding: 3rem 3.5rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    width: 100%;
+    max-width: 750px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mood-input-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.mood-input-card h2 {
+    margin-top: 0;
+    font-size: 1.9rem;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+/* Mood Selectors */
+.mood-selectors {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.mood-selector {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.6rem;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.mood-selector:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.mood-icon-circle {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background: var(--secondary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.8rem;
+    border: 3px solid transparent;
+    transition: all 0.25s ease;
+}
+
+.mood-selector span {
+    font-weight: 600;
+    font-size: 1rem;
+    color: #333;
+}
+
+.mood-selector.selected .mood-icon-circle {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 25px rgba(138, 99, 210, 0.5);
+}
+
+/* Mood Entry Form */
+.mood-entry-form textarea {
+    width: 100%;
+    height: 140px;
+    margin-top: 1rem;
+    padding: 1.1rem;
+    border-radius: 12px;
+    border: 1.5px solid #ddd;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    resize: vertical;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mood-entry-form textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 8px rgba(138, 99, 210, 0.3);
+}
+
+/* Buttons */
+.main-button, .secondary-button {
+    border: none;
+    padding: 13px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.25s ease;
+}
+
+.main-button {
+    background: var(--primary-color);
+    color: #fff;
+    box-shadow: 0 5px 12px rgba(138, 99, 210, 0.3);
+}
+
+.main-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(138, 99, 210, 0.4);
+    opacity: 0.95;
+}
+
+.secondary-button {
+    background: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+.secondary-button:hover {
+    background: #eae8f0;
+}
+
+/* Help Section */
+.help-section {
+    width: 100%;
+    max-width: 750px;
+    text-align: center;
+}
+
+.help-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.8rem;
+    margin-top: 1.8rem;
+}
+
+.help-box {
+    background-color: #ffffff;
+    padding: 2.2rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #333;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.help-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Mental Health Test Section */
+.mental-health-test {
+    margin-top: 3rem;
+    padding: 2.2rem;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    animation: fadeIn 0.7s ease-in-out;
+}
+
+.mental-health-text {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #150707;
+    line-height: 1.6;
+    margin-bottom: 1.3rem;
+}
+
+.mental-health-test .main-button {
+    padding: 13px 38px;
+    background: linear-gradient(135deg, var(--primary-color), #9b7fd6);
+    box-shadow: 0 6px 18px rgba(138, 99, 210, 0.35);
+    color: #000;
+}
+
+.mental-health-test .main-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(138, 99, 210, 0.45);
+    opacity: 0.95;
+    color: #000;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .mood-input-card, .help-section, .mental-health-test {
+        padding: 1.8rem;
+    }
+    .mood-icon-circle {
+        width: 60px;
+        height: 60px;
+        font-size: 2rem;
+    }
+    .mood-input-card h2 {
+        font-size: 1.6rem;
+    }
+    .mental-health-text {
+        font-size: 1rem;
+    }
+}

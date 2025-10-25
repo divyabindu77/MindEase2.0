@@ -1,0 +1,56 @@
+.breathing-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    text-align: center;
+    position: relative;
+}
+
+.back-link {
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+.breathing-circle {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #a8c0ff, #3f2b96); /* A calming gradient */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    
+    /* This is the key to the smooth animation */
+    transform: scale(1);
+    transition: transform 4s ease-in-out; 
+}
+
+.breathing-circle.growing {
+    transform: scale(1.2);
+}
+
+.breathing-text {
+    color: var(--white);
+}
+
+.breathing-text p {
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.breathing-text h1 {
+    font-size: 6rem;
+    margin: 0;
+    font-weight: 600;
+}
